@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: chiac-backend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: SESSION_SECRET
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: GOOGLE_CALLBACK_URL
+        value: https://your-backend-name.onrender.com/auth/google/callback
+      - key: FRONTEND_URL
+        value: https://your-frontend.vercel.app

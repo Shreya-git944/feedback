@@ -1,0 +1,27 @@
+{
+  "name": "chiac-frontend",
+  "version": "1.0.0",
+  "description": "CHIAC - Event Feedback System Frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.10.0",
+    "firebase": "^11.10.0",
+    "@react-oauth/google": "^0.12.1",
+    "axios": "^1.3.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^3.1.0",
+    "vite": "^4.2.0"
+  },
+  "engines": {
+    "node": "16.0.0",
+    "npm": "8.0.0"
+  }
+}
